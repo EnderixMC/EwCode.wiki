@@ -1,4 +1,3 @@
-# Data Types
 List of types of data you can pass as an argument and their usage:
 * String (`"<string>"`)
 * Integer (`<any-integer>`)
