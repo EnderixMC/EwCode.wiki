@@ -1,4 +1,3 @@
-# Commands
 Here is a list of all the built-in commands EwCode has, along with the amount of arguments they require and their function:
 * `print` - ∞ (Print text to stdout)
 * `set` - 2 (Set a variable)
