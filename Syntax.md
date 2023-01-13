@@ -12,7 +12,8 @@ func <func-name>:
 Replace `<func-name>` with the name of your function, and `<code>` with your code.
 *Example:*
 ```
-func SayHi:
+func SayHiTwice:
 print:"Hi!"
+print:"Hi again!"
 ^
 ```
