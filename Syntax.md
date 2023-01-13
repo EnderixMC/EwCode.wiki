@@ -1,4 +1,3 @@
-# Syntax
 ## Basic Usage
 `<command>:<arg(s)>`
 
