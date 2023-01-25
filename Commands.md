@@ -7,3 +7,4 @@ Here is a list of all the built-in commands EwCode has, along with the amount of
 * `loop` - 2 (Execute code given in a loop until the given condition is false)
 * `looprange` - 2 (Execute code the given number of times)
 * `call` - 1 (Execute a function)
+* `import` - 1 (Imports the module)
